@@ -16,4 +16,3 @@ Check Actions → Publish prototype for the deployment URL. If Pages was enabled
 ## Before launch
 
 Content and original company assets come from https://atpole.com/. Logos are rendered in white via CSS. The opening motor cutaway is an AI illustration. Replace with approved photography for model-specific marketing. Confirm the company name, leadership, client permissions, specifications and certification status before public release. The contact form opens an email draft and stores no data. Set up a form backend if direct submissions are needed. Plan redirects from legacy WordPress URLs before migrating the live domain.
-
