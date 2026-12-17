@@ -15,7 +15,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir public && cp -r assets *.html style.css site.js public/
+      - run: node components/build.mjs public
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
